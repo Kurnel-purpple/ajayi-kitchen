@@ -1,0 +1,11 @@
+#Mrs. Ajayi's Kitchen - branch settings
+shop: Mrs. Ajayi's Kitchen
+branch: Yaba
+open: true
+menu:
+  - jollof rice
+  - amala and ewedu
+  - small chops
+manager:
+  name: Tunde
+  phone: "07031234567"
