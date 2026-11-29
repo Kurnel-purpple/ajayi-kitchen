@@ -1,0 +1,1 @@
+Day 2: kernel = the boss of the hardware
