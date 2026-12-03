@@ -1,0 +1,8 @@
+08:15,walk-in,jollof rice,2,7000
+08:40,walk-in,amala and ewedu,1,2000
+09:05,whatsapp,jollof rice,1,3500
+10:30,walk-in,small chops,3,4500
+11:10,whatsapp,jollof rice,4,14000
+12:45,walk-in,amala and ewedu,2,4000
+13:20,whatsapp,fried plantain,2,1600
+14:00,walk-in,jollof rice,1,3500
